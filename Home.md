@@ -1,1 +1,8 @@
-Welcome to the dieto-website wiki!
+#Dieto-website
+##　対象
+
+###　目的
+
+###　機能
+
+###　ページ
