@@ -33,4 +33,6 @@
 * ユーザーが住んでいる場所によってフレンドを推薦します。その結果、近い公園・ジムで一緒にトレーニングできることになるます。
 
 ##　IV.ページ
+
+## データベース定義
 >* [user_database](https://github.com/longthhust/dieto-website/wiki/UserDatabase)
