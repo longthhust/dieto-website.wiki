@@ -35,5 +35,5 @@
 ##　IV.ページ
 
 ## データベース定義
->* [user_database](https://github.com/longthhust/dieto-website/wiki/User)
+>* [user](https://github.com/longthhust/dieto-website/wiki/User)
 >* [user log ](https://github.com/longthhust/dieto-website/wiki/User-Log)
